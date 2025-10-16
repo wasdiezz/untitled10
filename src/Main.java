@@ -1,5 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello world!");
+        int  z = 66;
+        System.out.println(234 + z);
     }
 }
